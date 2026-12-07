@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Enter a word to view it on the next page.">
+    <title>Enter a Word</title>
+    <style>
+        .word-input {
+            width: 60%;
+            height: 150px;
+            padding: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Type a word below:</h1>
+
+    <!-- Point the action to the new URL name we just made -->
+    <form  method="get" action="{% url 'show_word' %}">
+        <textarea name="word" class="word-input"></textarea>
+        <button type="submit">Submit</button>
+    </form>
+</body>
+
+</html>
+

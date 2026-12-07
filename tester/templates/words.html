@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="View the word you entered and return to try again.">
+    <title>Result</title>
+</head>
+
+<body>
+    <h1>The word you typed is:</h1>
+
+    <!-- Display the word passed from the view -->
+<h2>{{ word|linebreaks }}</h2>
+
+    <!-- A link to go back and try again -->
+    <a href="{% url 'index' %}">Go back</a>
+</body>
+
+</html>
