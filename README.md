@@ -1,0 +1,40 @@
+# testapps
+
+A Django project containing multiple applications for learning, experimentation, and small utilities. Built while following the official [Django 6.1 tutorial](https://docs.djangoproject.com/en/6.1/intro/overview/) and expanded with additional apps over time.
+
+## Apps
+
+| App | Status | Description |
+|-----|--------|-------------|
+| `news` | In progress | Based on the [Django overview tutorial](https://docs.djangoproject.com/en/6.1/intro/overview/). A simple news/publishing app. |
+| `pages` | In progress | Static/standalone pages app. |
+| `tester` | ✅ Complete | Word-counting utility app. |
+| *more* | — | Additional apps planned. |
+
+## Requirements
+
+- Python 3.x
+- Django 6.1
+
+## Getting Started
+
+```bash
+# Clone the repository
+git clone <repo-url>
+cd testapps
+
+# Create and activate a virtual environment
+python -m venv .venv
+source .venv/bin/activate   # Windows: .venv\Scripts\activate
+
+# Install dependencies
+pip install django
+
+# Apply migrations
+python manage.py migrate
+
+# Run the development server
+python manage.py runserver
+
+
+## Screenshots news app - a newspaper archive
