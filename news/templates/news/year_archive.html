@@ -1,0 +1,13 @@
+{% extends "news/base.html" %}
+
+{% block title %}Articles for {{ year }}{% endblock %}
+
+{% block content %}
+<h1>Articles for {{ year }}</h1>
+
+{% for article in article_list %}
+<h2>{{ article.headline }}</h2>
+<h3>By {{ article.reporter.full_name }}</h3>
+<p>Published {{ article.pub_date|date:"F j, Y" }}</p>
+{% endfor %}
+{% endblock %}

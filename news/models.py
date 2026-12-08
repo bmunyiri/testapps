@@ -12,6 +12,7 @@ class Article(models.Model):
     headline = models.CharField(max_length=200)
     pub_date = models.DateField()
     reporter = models.ForeignKey(Reporter, on_delete=models.CASCADE)
+    content = models.TextField()
     
     def __str__(self):
         return self.headline
