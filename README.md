@@ -38,4 +38,4 @@ python manage.py runserver
 ```
 
 ## Screenshots news app - a newspaper archive
-![Articles for the year 2020](screenshots/## 📸 Screenshots
+![Articles for the year 2020](screenshots/articles_for_2020.png)
