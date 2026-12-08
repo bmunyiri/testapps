@@ -35,6 +35,7 @@ python manage.py migrate
 
 # Run the development server
 python manage.py runserver
-
+```
 
 ## Screenshots news app - a newspaper archive
+![Articles for the year 2020](screenshots/## 📸 Screenshots
