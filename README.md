@@ -39,3 +39,7 @@ python manage.py runserver
 
 ## Screenshots news app - a newspaper archive
 ![Articles made in 2020 ](news/screenshots/articles_for_2020.png)
+
+## Screenshots pages app - SimpleTestCase - 
+check that about URLs return HTTP 200 status code
+![Articles made in 2020 ](news/screenshots/page_test.png)
