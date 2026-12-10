@@ -8,7 +8,7 @@ A Django project containing multiple applications for learning, experimentation,
 |-----|--------|-------------|
 | `news` | In progress | Based on the [Django overview tutorial](https://docs.djangoproject.com/en/6.1/intro/overview/). A simple news/publishing app. |
 | `pages` | In progress | Static/standalone pages app. |
-| `tester` | ✅ Complete | Word-counting utility app. |
+| `tester` | In progess | Word-counting utility app. |
 | *more* | — | Additional apps planned. |
 
 ## Requirements
