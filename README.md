@@ -43,3 +43,7 @@ python manage.py runserver
 ## Screenshots pages app - SimpleTestCase - 
 check that about URLs return HTTP 200 status code
 ![ test the about page url ](pages/screenshots/page_test.png)
+
+## Screenshots pages app - SimpleTestCase - 
+Pages app renders data from the database
+![ test the about page url ](pages/screenshots/post_list.png)
