@@ -40,10 +40,10 @@ python manage.py runserver
 ## Screenshots news app - a newspaper archive
 ![Articles made in 2020 ](news/screenshots/articles_for_2020.png)
 
-## Screenshots pages app - SimpleTestCase - 
+## Screenshots pages app - SimpleTestCase 
 check that about URLs return HTTP 200 status code
 ![ test the about page url ](pages/screenshots/page_test.png)
 
-## Screenshots pages app - SimpleTestCase - 
+## Screenshots pages app - post_list render  
 Pages app renders data from the database
 ![ test the about page url ](pages/screenshots/post_list.png)
