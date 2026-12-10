@@ -1,11 +1,29 @@
 
 {% extends "pages/base.html" %}
 
+{% comment %}
+    About page template
+
 {% block content %}
 <h1>About Us</h1>
-<p>{{ content }}</p>
-<p>Name: {{ name }}</p>
-<p>Age: {{ age }}</p>
-{% comment %}This is just a comment. It won't appear on the web page!{% endcomment %}
+{{ greeting|upper }}  
+<ul>
+{% for widget in widgets %}
+<li>{{ widget}}</li>
+{% endfor %}
+</ul>
 {% endblock %}
+{% endcomment %}
 
+
+
+{% block content %}
+<h1>About Us</h1>
+{{ greeting|title }}
+<ul>
+{% for widget in inventory_list %} 
+    <li>{{ widget }}</li>
+{% endfor %}
+</ul>
+<p>Current time: {{ now }}</p>
+{% endblock %}

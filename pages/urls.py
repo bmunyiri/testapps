@@ -1,6 +1,7 @@
-from . import views
 from django.urls import path
+from . import views
 
 urlpatterns = [
-    path('about/', views.about, name='about'),
-]   
+    path("post_list/", views.post_list, name="post_list"),
+
+]

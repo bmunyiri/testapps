@@ -1,0 +1,19 @@
+{% extends 'pages/base.html' %}
+
+{% block content %}
+<h1>Message Board Homepage</h1>
+
+<ul class="post-list">
+    {% for post in posts %}
+    <li class="post-item">
+        <span class="post-title">{{ post.title| title }}</span>
+        <p class="post-content">{{ post.content }}</p>
+        <span class="post-meta">Created: {{ post.created_at|date:"M d, Y, P"|default:"Unknown date" }}</span>
+    </li>
+    {% empty %}
+    <li class="post-item">
+        <p class="post-content">No posts available yet.</p>
+    </li>
+    {% endfor %}
+</ul>
+{% endblock content %}

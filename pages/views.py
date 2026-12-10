@@ -1,10 +1,9 @@
 from django.shortcuts import render
+from .models import Post
 
-# Create your views here.
-def about(request):
-    context = {
-        'name': 'Alice',
-        'age': 30,
-        'content': 'Welcome to the about page.'
-    }
-    return render(request, 'pages/about.html', context) 
+
+
+
+def post_list(request):
+    posts = Post.objects.all()
+    return render(request, "pages/post_list.html", {"posts": posts})

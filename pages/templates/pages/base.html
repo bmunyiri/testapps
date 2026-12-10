@@ -1,14 +1,20 @@
-    <!DOCTYPE html>
-    <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Document</title>
-    </head>
-    <body>
-              
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Message Board</title>
+    <!-- Link to the CSS file -->
+    <link rel="stylesheet" href="{% static 'pages/style.css' %}">
+</head>
+
+<body>
+    <div class="container">
         {% block content %}
-        {% endblock %}   
-        
-    </body>
-    </html>
+        {% endblock content %}
+    </div>
+</body>
+
+</html>
