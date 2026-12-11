@@ -4,12 +4,12 @@ A Django project containing multiple applications for learning, experimentation,
 
 ## Apps
 
-| App | Status | Description |
-|-----|--------|-------------|
-| `news` | In progress | Based on the [Django overview tutorial](https://docs.djangoproject.com/en/6.1/intro/overview/). A simple news/publishing app. |
-| `pages` | In progress | Static/standalone pages app. |
-| `tester` | In progess | Word-counting utility app. |
-| *more* | — | Additional apps planned. |
+| App | Description |
+|-----|-------------|
+| `news` | Based on the [Django overview tutorial](https://docs.djangoproject.com/en/6.1/intro/overview/). A simple news/publishing app. |
+| `pages` | Standalone pages app. |
+| `tester` | Word-counting utility app. |
+| *more* | Additional apps planned. |
 
 ## Requirements
 
@@ -49,10 +49,10 @@ Check that the about URL returns an HTTP 200 status code
 Pages app renders data from the database
 ![ test the about page url ](pages/screenshots/post_list.png)
 
-## Screenshots pages app - post_list render  
+## Screenshots pages app - test  
 Use the hook setUpTestData() to create our test data
 ![ test the about page url ](pages/screenshots/test_case.png)
 
-## Screenshots pages app - post_list render  
-Use the hook setUpTestData() to create our test data
+## Screenshots pages app - unit test  
+Test to create our test data
 ![ test the about page url ](pages/screenshots/unit_test.png)
