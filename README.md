@@ -52,3 +52,7 @@ Pages app renders data from the database
 ## Screenshots pages app - post_list render  
 Use the hook setUpTestData() to create our test data
 ![ test the about page url ](pages/screenshots/test_case.png)
+
+## Screenshots pages app - post_list render  
+Use the hook setUpTestData() to create our test data
+![ test the about page url ](pages/screenshots/unit_test.png)
